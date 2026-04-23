@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+dist/
+client/dist/
+build/
+.env
+server/.env
+
+# IDEs
+.idea/
+.vscode/
+
+# System
+.DS_Store
+*.log
